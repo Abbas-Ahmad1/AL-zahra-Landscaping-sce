@@ -107,7 +107,7 @@ const Home = () => {
             <Button asChild size="lg" className="bg-primary-foreground text-primary hover:bg-secondary text-lg px-8">
               <Link to="/services">View Our Services</Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 text-lg px-8">
+            <Button asChild size="lg" variant="outline" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground text-lg px-8">
               <Link to="/contact">Get a Free Quote</Link>
             </Button>
           </div>
@@ -206,7 +206,7 @@ const Home = () => {
             <Button asChild size="lg" className="bg-primary-foreground text-primary hover:bg-secondary">
               <Link to="/contact">Get Free Consultation</Link>
             </Button>
-            <Button asChild size="lg" variant="outline" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10">
+            <Button asChild size="lg" variant="outline" className="bg-transparent border-primary-foreground text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground">
               <a href="tel:+971555604136">Call Now: +971 55 560 4136</a>
             </Button>
           </div>
